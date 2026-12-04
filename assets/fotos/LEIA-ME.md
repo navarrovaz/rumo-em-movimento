@@ -11,7 +11,7 @@ Formato: JPG, até 400 KB cada. Sem texto por cima: a página já cuida disso.
 | A edição em números | `numeros-1.jpg` a `numeros-4.jpg` | Deitada, gente em ação |
 | Setembro, outubro, novembro | `setembro.jpg`, `outubro.jpg`, `novembro.jpg` | Em pé, tela cheia. Rosto na metade de cima |
 | Os encontros: escalada | `momentos/escalada-1.jpg` a `escalada-9.jpg` | **Prontas.** A 4 e a 9 são as fotos do grupo, deitadas |
-| Os encontros: defesa pessoal | `momentos/luta-1.jpg` a `luta-4.jpg` | Em pé. A 1 e a 4 aparecem maiores |
+| Os encontros: defesa pessoal | `momentos/luta-1.jpg` a `luta-8.jpg` | **Prontas.** A 8 é a foto do grupo |
 | Melhores momentos | `momentos/galeria-1.jpg` a `galeria-14.jpg` | **Prontas**, com fotos do passeio da escalada |
 | Equipe destaque | `equipe-destaque.jpg` | Grupo, em pé ou quadrada |
 | Encerramento | `encerramento.jpg` | Em pé, todo mundo junto |

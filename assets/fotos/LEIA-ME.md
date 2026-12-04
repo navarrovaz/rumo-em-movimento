@@ -62,3 +62,4 @@ Cada atleta tem dois arquivos: `atletas/nome-sobrenome.jpg` (prêmios) e `atleta
 - `gabriel-guimaraes`
 - `victor-samuel`
 - `lacir-ferreira`
+- `julia-raquel`

@@ -63,3 +63,5 @@ Cada atleta tem dois arquivos: `atletas/nome-sobrenome.jpg` (prêmios) e `atleta
 - `victor-samuel`
 - `lacir-ferreira`
 - `julia-raquel`
+- `gustavo-augusto`
+- `giuliana-britto` (só a foto grande: aparece apenas na seção Revelação, a pedido; não criar a miniatura)

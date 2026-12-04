@@ -57,7 +57,7 @@ Suba a foto de todos, não só a dos premiados: no GitHub a lista de arquivos é
 
 ## Fotos de atletas prontas
 
-Cada atleta tem dois arquivos: `atletas/nome-sobrenome.jpg` (prêmios) e `atletas/mini/nome-sobrenome.jpg` (rosto, para as listas). Os dois são gerados por `_fonte/foto_atleta.py`.
+Cada atleta tem dois arquivos: `atletas/nome-sobrenome.jpg` (prêmios) e `atletas/mini/nome-sobrenome.jpg` (rosto, para as listas). Nas listas só aparecem fotos dos 5 primeiros de "Antes e depois" e dos 3 primeiros do "Ranking geral". Os dois são gerados por `_fonte/foto_atleta.py`.
 
 - `gabriel-guimaraes`
 - `victor-samuel`

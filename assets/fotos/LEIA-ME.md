@@ -6,7 +6,7 @@ Formato: JPG, até 400 KB cada. Sem texto por cima: a página já cuida disso.
 
 | Capítulo | Arquivo | Como deve ser |
 |:---|:---|:---|
-| Abertura | `capa.jpg` | Em pé. A mais forte da edição. O título ocupa o terço de baixo |
+| Abertura | `capa.jpg` | **Pronta.** A turma fica na metade de baixo da foto |
 | Os times | `times/azul.jpg`, `times/verde.jpg`, `times/amarelo.jpg` | Grupo do time, deitada ou quadrada |
 | A edição em números | `numeros-1.jpg` a `numeros-4.jpg` | Deitada, gente em ação |
 | Setembro, outubro, novembro | `setembro.jpg`, `outubro.jpg`, `novembro.jpg` | Em pé, tela cheia. Rosto na metade de cima |

@@ -66,4 +66,4 @@ Cada atleta tem dois arquivos: `atletas/nome-sobrenome.jpg` (prêmios) e `atleta
 - `gustavo-augusto`
 - `giuliana-britto` (só a foto grande: aparece apenas na seção Revelação, a pedido; não criar a miniatura)
 - `rayane-andrade`
-- `wesley-nicolau` (só a miniatura: aparece apenas em "Antes e depois")
+- `wesley-nicolau`

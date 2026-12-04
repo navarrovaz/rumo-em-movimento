@@ -54,3 +54,9 @@ Suba a foto de todos, não só a dos premiados: no GitHub a lista de arquivos é
 | Rayane Andrade | `atletas/rayane-andrade.jpg` |
 | Victor Samuel | `atletas/victor-samuel.jpg` |
 | Wesley Nicolau | `atletas/wesley-nicolau.jpg` |
+
+## Fotos de atletas prontas
+
+Cada atleta tem dois arquivos: `atletas/nome-sobrenome.jpg` (prêmios) e `atletas/mini/nome-sobrenome.jpg` (rosto, para as listas). Os dois são gerados por `_fonte/foto_atleta.py`.
+
+- `gabriel-guimaraes`

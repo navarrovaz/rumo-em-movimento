@@ -7,20 +7,17 @@ Formato: JPG, até 400 KB cada. Sem texto por cima: a página já cuida disso.
 | Capítulo | Arquivo | Como deve ser |
 |:---|:---|:---|
 | Abertura | `capa.jpg` | **Pronta.** A turma fica na metade de baixo da foto |
-| Os times | `times/azul.jpg`, `times/verde.jpg`, `times/amarelo.jpg` | Grupo do time, deitada ou quadrada |
-| A edição em números | `numeros-1.jpg` a `numeros-4.jpg` | Deitada, gente em ação |
-| Setembro, outubro, novembro | `setembro.jpg`, `outubro.jpg`, `novembro.jpg` | Em pé, tela cheia. Rosto na metade de cima |
 | Os encontros: escalada | `momentos/escalada-1.jpg` a `escalada-9.jpg` | **Prontas.** A 4 e a 9 são as fotos do grupo, deitadas |
 | Os encontros: defesa pessoal | `momentos/luta-1.jpg` a `luta-8.jpg` | **Prontas.** A 8 é a foto do grupo |
 | Melhores momentos | `momentos/galeria-1.jpg` a `galeria-14.jpg` | **Prontas**, com fotos do passeio da escalada |
-| Equipe destaque | `equipe-destaque.jpg` | Grupo, em pé ou quadrada |
-| Encerramento | `encerramento.jpg` | Em pé, todo mundo junto |
+
+Os times, os números, os meses, a equipe destaque e o encerramento ficam sem foto, só com cor e texto (decisão de 04/12/2026).
 
 ## Atletas
 
 Em pé, rosto na metade de cima. A mesma foto serve para o ranking, os prêmios e o pódio.
 
-Suba a foto de todos, não só a dos premiados: no GitHub a lista de arquivos é pública e entregaria o resultado. Pelo mesmo motivo, suba `equipe-destaque.jpg` só perto do evento, ou use nela uma foto de todo o grupo.
+Suba a foto de todos, não só a dos premiados: no GitHub a lista de arquivos é pública e entregaria o resultado.
 
 | Atleta | Arquivo |
 |:---|:---|
